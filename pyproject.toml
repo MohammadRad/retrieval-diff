@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retrieval-diff"
+version = "0.1.0"
+description = "Compare two retrieval runs against binary relevance judgments"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+retrieval-diff = "retrieval_diff:main"
+
+[tool.setuptools]
+py-modules = ["retrieval_diff"]
